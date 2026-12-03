@@ -5,7 +5,7 @@ TOP = chip_top
 
 PDK_ROOT ?= $(MAKEFILE_DIR)/gf180mcu
 PDK ?= gf180mcuD
-PDK_COMMIT ?= 93ff4ad5edd74ed72f444d2aecead86afe90b072
+PDK_COMMIT ?= 90e033ba34bd5ee3091c8ea0d61c04c5f038fd74
 
 # Available SCL libraries:
 # gf180mcu_as_sc_mcu7t3v3
