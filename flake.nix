@@ -9,7 +9,7 @@
   };
 
   inputs = {
-    librelane.url = "github:librelane/librelane/dev";
+    librelane.url = "github:librelane/librelane/3.1.0rc1";
   };
 
   outputs =
@@ -74,6 +74,7 @@
                 # (cocotb is only supported on some platforms due to ghdl-bin:
                 # https://github.com/fossi-foundation/nix-eda/blob/main/nix/ghdl-bin.toml)
                 cocotb
+                pytest
               ];
           });
         }
