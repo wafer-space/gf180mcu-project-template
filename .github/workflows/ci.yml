@@ -89,7 +89,7 @@ jobs:
           nix develop --command make sim
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
       - name: Implement the Chip
         if: success() || failure()
         run: |
@@ -121,4 +121,4 @@ jobs:
           nix develop --command make sim-gl
           # cocotb also returns 0 upon failure
           # check the simulation results
-          ! grep failure cocotb/sim_build/results.xml
+          grep 'errors="0" failures="0"' cocotb/sim_build/results.xml
