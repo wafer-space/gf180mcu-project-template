@@ -35,9 +35,11 @@ set_max_fanout $::env(MAX_FANOUT_CONSTRAINT) [current_design]
 if { [info exists ::env(MAX_TRANSITION_CONSTRAINT)] } {
     set_max_transition $::env(MAX_TRANSITION_CONSTRAINT) [current_design]
 }
-if { [info exists ::env(MAX_CAPACITANCE_CONSTRAINT)] } {
-    set_max_capacitance $::env(MAX_CAPACITANCE_CONSTRAINT) [current_design]
-}
+
+# Use the max capacitance from the liberty files
+#if { [info exists ::env(MAX_CAPACITANCE_CONSTRAINT)] } {
+#    set_max_capacitance $::env(MAX_CAPACITANCE_CONSTRAINT) [current_design]
+#}
 
 set clocks [get_clocks $clock_port]
 
