@@ -180,11 +180,11 @@ if { $::env(PDN_CORE_RING) == 1 } {
 
         add_pdn_connect \
             -grid stdcell_grid \
-            -layers "$::env(PDN_CORE_VERTICAL_LAYER) Metal2"
+            -layers "$::env(PDN_VERTICAL_LAYER) Metal2"
         
         add_pdn_connect \
             -grid stdcell_grid \
-            -layers "$::env(PDN_CORE_HORIZONTAL_LAYER) Metal2"
+            -layers "$::env(PDN_HORIZONTAL_LAYER) Metal2"
 
     } else {
         throw APPLICATION "PDN_CORE_RING cannot be used when PDN_MULTILAYER is set to false."
